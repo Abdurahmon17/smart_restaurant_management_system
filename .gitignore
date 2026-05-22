@@ -1,0 +1,8 @@
+env
+venv
+.venv
+venv/
+__pycache__/
+.env
+db.sqlite3
+BitePlate_Full_Portfolio.docx
